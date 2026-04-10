@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Additional Information -->
+    <meta name="author" content="">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <title>28 - Image Carousel, Icon Library, and Forms</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- icon library -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" defer
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+    <header class="container d-flex align-items-center justify-content-between flex-wrap py-5">
+        <h1 class="me-3"><i class="bi bi-calendar-heart-fill text-danger"></i> Save the Animals</h1>
+        <!-- navigation-->
+        <nav>
+            <ul class="nav nav-pills">
+                <li class="nav-item">
+                    <a class="nav-link active bg-dark" aria-current="page" href="#">Sign the Petition</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link link-dark" href="#">Attend a Rally</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link link-dark" href="#">Donate</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- Carousel -->
+        <div id="carouselExampleCaptions" class="carousel slide">
+            <!-- indicators on the bottom of the slides -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+            <!-- content/slides -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/la-la-fifi.webp" class="d-block w-100" alt="kitty with shower cap">
+                    <div class="carousel-caption d-none d-md-block bg-secondary">
+                        <h2 class="">Stop Stock Photographers</h2>
+                        <p class="lead ">Every year, dozens of animals are humiliated for the sake of stock photos.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/mr-bigglesworth.webp" class="d-block w-100" alt="hairless kitty">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Pets deserve dignity.</h2>
+                        <p class="lead">Animals are our companions, not playthings to dress up for our amusement.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/shiba-smile.webp" class="d-block w-100" alt="Shiba getting teeth brushed">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Do your part.</h2>
+                        <p class="lead">Limit your consumption of unethical stock photographs by refusing to purchase
+                            licenses for images of cats in tiny party hats or dogs in adorable sunglasses.</p>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- arrows -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <!-- main content / form -->
+        <section class="container my-5">
+            <div class="row justify-content-center">
+                <div class="col-md-10 col-lg-8 col-xxl-6">
+                    <h2 class="display-4">
+                        Sign the Petition
+                        <svg xmlns="http://www.w3.org/2000/svg" width="3rem" height="3rem" fill="currentColor"
+                            class="bi bi-vector-pen" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="M10.646.646a.5.5 0 0 1 .708 0l4 4a.5.5 0 0 1 0 .708l-1.902 1.902-.829 3.313a1.5 1.5 0 0 1-1.024 1.073L1.254 14.746 4.358 4.4A1.5 1.5 0 0 1 5.43 3.377l3.313-.828zm-1.8 2.908-3.173.793a.5.5 0 0 0-.358.342l-2.57 8.565 8.567-2.57a.5.5 0 0 0 .34-.357l.794-3.174-3.6-3.6z" />
+                            <path fill-rule="evenodd" d="M2.832 13.228 8 9a1 1 0 1 0-1-1l-4.228 5.168-.026.086z" />
+                        </svg>
+                    </h2>
+                    <p>Let the government know that we will not stand for Big Stock Photography's shady lobbying
+                        practices and backroom
+                        deals. As a civilized nation, we must stop the needless onslaught of hamsters with tiny cupcakes
+                        and birds with
+                        cute little bow ties. We demand change, and we demand it <em>now</em>.</p>
+
+                        <!-- form -->
+                         <form class="mt-5">
+
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Your Name</label>
+                                <input type="text" class="form-control" id="name">
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email address</label>
+                                <input type="email" class="form-control" id="email" aria-describedby="emailHelp">
+                                <div id="emailHelp" class="form-text">We'll never share your email with anyone else. Except maybe Frank's Used Car Lot, Farmers Only, or the Church of Scientology.</div>
+                            </div>
+                            
+                            <div class="mb-3 form-check">
+                                <input type="checkbox" class="form-check-input" id="sign-up" value="TRUE">
+                                <label class="form-check-label" for="sign-up">Sign me up for the thrice-daily newsletter and wholly unnecessary campaign updates.</label>
+                            </div>
+                            <button type="submit" class="btn btn-dark">Sign Now</button>
+                        </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-secondary py-5">
+        <div class="container text-center text-white-50">
+        <h2>&copy;
+            <script>document.write(new Date().getFullYear())</script> Stop Stock Photographers
+        </h2>
+        <p>SSP is a registered non-profit organisation. … what, did you think this was a parody? Is everything a joke to
+            you?</p>
+        </div>
+    </footer>
+
+
+    <!-- Footer -->
+
+   
+</body>
+
+</html>
